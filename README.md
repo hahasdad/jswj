@@ -17,3 +17,6 @@ assets/images/room.jpg（首页和展区）、era0.jpg 至 era3.jpg、item0.jpg 
 - 检查展品真实性及照片、音频授权、逐条史料出处。
 - 用学校网络测试已部署网站；分别扫描二维码和读取NFC标签。
 - 本次仅做 JavaScript 语法检查，未进行真实浏览器交互测试。
+
+## V2.1 三维展厅
+数字展厅新增「进入3D展厅」按钮。原始 Polycam GLB 位于 assets/models/exhibition.glb。查看器为本地 WebGL 实现，不依赖 CDN，专门适配当前单网格、JPEG 纹理的模型；更换其他结构的 GLB 可能需调整解析器。单指拖动、双指缩放、鼠标滚轮、重置与全屏按钮。模型仅在点击入口后请求。请通过 GitHub Pages 或本地 HTTP 服务访问（不要使用 file:// 预览三维功能）：在目录运行 `python -m http.server 8000`，打开 http://localhost:8000/。本版尚未在实际浏览器/手机进行渲染测试。部署时将压缩包内容覆盖仓库同名文件并保留 .git 及已有照片，然后 git add . / git commit / git push。公开部署前确认组长及展区扫描素材允许公开。
