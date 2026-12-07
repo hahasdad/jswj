@@ -20,3 +20,6 @@ assets/images/room.jpg（首页和展区）、era0.jpg 至 era3.jpg、item0.jpg 
 
 ## V2.1 三维展厅
 数字展厅新增「进入3D展厅」按钮。原始 Polycam GLB 位于 assets/models/exhibition.glb。查看器为本地 WebGL 实现，不依赖 CDN，专门适配当前单网格、JPEG 纹理的模型；更换其他结构的 GLB 可能需调整解析器。单指拖动、双指缩放、鼠标滚轮、重置与全屏按钮。模型仅在点击入口后请求。请通过 GitHub Pages 或本地 HTTP 服务访问（不要使用 file:// 预览三维功能）：在目录运行 `python -m http.server 8000`，打开 http://localhost:8000/。本版尚未在实际浏览器/手机进行渲染测试。部署时将压缩包内容覆盖仓库同名文件并保留 .git 及已有照片，然后 git add . / git commit / git push。公开部署前确认组长及展区扫描素材允许公开。
+
+## V2.2 室内第一人称
+默认室内中心点（模型坐标 0, 约 0.18, 0），模型底部上方 1.55 个坐标单位；实际比例未实测。拖动转头，WASD/方向键或屏幕方向按钮移动，模型全览切换回原模式。移动仅限制模型包围盒，无精确碰撞，可能穿过家具或扫描缺口。覆盖网站目录内文件，保留 .git，再 git add . / git commit / git push。
